@@ -1,0 +1,28 @@
+{
+  "employee": [
+    {
+      "id": 1,
+      "name": "Leang Chanmolika",
+      "age": "20",
+      "position": "Developer"
+    },
+    {
+      "id": 2,
+      "name": "John Doe",
+      "age": "25",
+      "position": "Designer"
+    },
+    {
+      "id": 3,
+      "name": "Jane Smith",
+      "age": "30",
+      "position": "Manager"
+    },
+    {
+      "name": "Pich Pong",
+      "age": "21",
+      "position": "Senior Developer",
+      "id": 4
+    }
+  ]
+}
